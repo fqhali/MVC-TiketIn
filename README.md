@@ -117,7 +117,6 @@ Pengujian langsung di browser mengungkap beberapa isu visual/layout dan seluruhn
 ## 5. Panduan Singkat Menjalankan & Akun Demo
 
 ```powershell
-cd "c:\ff\mtr 5\pbkk\tiketin\codeigniter4-framework-d755dca"
 php spark serve
 ```
 
