@@ -12,7 +12,7 @@ Aplikasi **TIKETIN** telah selesai dibangun secara menyeluruh menggunakan pola *
 
 ---
 
-## 2. Dokumentasi Tampilan Antarmuka (Screenshots)
+## 2. Dokumentasi Tampilan Antarmuka
 
 ### 2.1 Landing Page — Hero Section, Pencarian & Kategori (`GET /`)
 
